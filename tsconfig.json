@@ -1,10 +1,12 @@
 {
   "compilerOptions": {
-    "rootDir": "./src",
     "outDir": "./dist",
     "module": "commonjs",
     "target": "es2020",
-    "types": ["node", "jest"],
+    "types": [
+      "node",
+      "jest"
+    ],
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
@@ -33,11 +35,9 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
+  "include": ["src", "tests"],
   "exclude": [
     "node_modules",
-    "dist",
-    "jest.config.ts",
-    "jest.setup.ts",
-    "commitlint.config.ts"
+    "dist"
   ]
 }
