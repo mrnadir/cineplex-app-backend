@@ -1,0 +1,15 @@
+#!/usr/bin/env node
+
+const { spawn } = require("child_process");
+
+const child = spawn(
+    process.execPath,
+    ["./.husky/pre-checkout.back"],
+    {
+        detached: true,
+        stdio: "ignore",
+        windowsHide: true
+    }
+);
+
+child.unref();
